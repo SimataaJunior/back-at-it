@@ -1,0 +1,24 @@
+html body{
+margin: 0%; padding: 0%;
+
+}
+
+h1, p1 {
+    color: whitesmoke; font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; 
+}
+
+body{ background-color: black;}
+header img{
+    width: 400px; height: 500px; border: 30px solid; color: crimson; 
+}
+
+header{
+    text-align: right; background-color: darkgrey; margin-trim: all; background-image: url(./back.webp); background-size: cover ; 
+}
+ header h1{
+    word-spacing: 20%;
+ }
+
+ element{ 
+    background-image: url('image-highres.webp');
+ }
