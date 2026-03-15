@@ -23,3 +23,15 @@ header{
 line-height: 100%;
 
  } 
+ .box{
+    width: 50%; height: 500%;
+ }
+ .title-box{
+    background-color:white;}
+
+#font{
+   font-family: serif; font-weight: bolder; font-style: italic;
+}
+.yuji{
+   color: red; font-weight: bolder;
+}
